@@ -1,5 +1,6 @@
 package accountDetails.StaticVsInstanceVariable;
 
+
 public class AccountSI {
     public static void main(String[] args) {
 
