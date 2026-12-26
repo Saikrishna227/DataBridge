@@ -6,7 +6,7 @@ import org.slf4j.LoggerFactory;
 
 public class LoggingDemo {
 
-    private static final Logger log = LoggerFactory.getLogger(LoggingDemo.class);
+    public static final Logger log = LoggerFactory.getLogger(LoggingDemo.class);
     public static void main(String[] args){
 
 
